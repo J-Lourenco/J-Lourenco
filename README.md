@@ -1,4 +1,4 @@
-## Hi there 👋
+Me aventuro em tecnologia e em livros
 
 <!--
 **J-Lourenco/J-Lourenco** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
